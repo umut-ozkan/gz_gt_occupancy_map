@@ -1,0 +1,19 @@
+# Colcon/ROS 2 build artifacts
+build/
+install/
+log/
+
+# CMake build directories
+cmake-build-*/
+
+# Editor/IDE
+.vscode/
+.idea/
+
+# OS/filesystem
+.DS_Store
+Thumbs.db
+
+# Python cache
+__pycache__/
+*.pyc

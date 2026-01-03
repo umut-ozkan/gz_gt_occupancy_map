@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>gz_gt_occupancy_map</name>
+  <version>0.0.0</version>
+  <description>Gazebo Sim 2D occupancy map system plugin.</description>
+  <maintainer email="ozkanumut57@gmail.com">umut</maintainer>
+  <license>TODO: License declaration</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <depend>rclcpp</depend>
+  <depend>nav_msgs</depend>
+  <depend>geometry_msgs</depend>
+  <depend>gz-sim8</depend>
+  <depend>gz-msgs10</depend>
+  <depend>gz-transport13</depend>
+  <depend>gz-common5</depend>
+  <depend>sdformat14</depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
